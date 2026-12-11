@@ -1,0 +1,72 @@
+{
+    "name": "klxm/pdf",
+    "description": "PDF documents from HTML for REDAXO 6 with dompdf – thin, secure by default, SVG friendly (e.g. maps from klxm/maps)",
+    "homepage": "https://github.com/KLXM/pdf",
+    "type": "redaxo-addon",
+    "license": "MIT",
+    "keywords": [
+        "redaxo",
+        "redaxo-addon",
+        "redaxo6",
+        "pdf",
+        "dompdf",
+        "svg"
+    ],
+    "authors": [
+        {
+            "name": "Thomas Skerbis",
+            "homepage": "https://github.com/skerbis",
+            "role": "Lead"
+        },
+        {
+            "name": "KLXM Crossmedia GmbH",
+            "homepage": "https://klxm.de"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/KLXM/pdf/issues",
+        "source": "https://github.com/KLXM/pdf"
+    },
+    "require": {
+        "php": "^8.5",
+        "ext-dom": "*",
+        "ext-mbstring": "*",
+        "dompdf/dompdf": "^3.1",
+        "redaxo/core": "^6.0@dev"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^12.5 || ^13.1"
+    },
+    "suggest": {
+        "ext-gd": "Raster images (PNG, JPEG, GIF, WebP) in PDF documents",
+        "klxm/maps": "Static SVG maps for documents (Maps::static())"
+    },
+    "autoload": {
+        "psr-4": {
+            "Klxm\\Pdf\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Klxm\\Pdf\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "redaxo/composer-plugin": true,
+            "symfony/runtime": true
+        }
+    },
+    "extra": {
+        "redaxo": {
+            "addon-class": "Klxm\\Pdf\\PdfAddon"
+        },
+        "branch-alias": {
+            "dev-main": "1.x-dev"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
