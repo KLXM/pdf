@@ -96,8 +96,9 @@ Bilder werden immer von der Festplatte gelesen, nie über HTTP. Erlaubt ist der 
 <img src="<?= Pdf::dataUri(Path::addonData('shop', 'stempel.png')) ?>" alt="">   <!-- Datei außerhalb von public/ -->
 ```
 
-Bilder des Media Managers (`/media/typ/datei.jpg`) entstehen erst bei einer Anfrage und sind keine Datei – hier das
-Original oder eine Data-URI verwenden.
+Bilder des Media Managers gehen ebenfalls (`/media/typ/datei.jpg` oder `index.php?rex_media_type=…&rex_media_file=…`):
+Das AddOn erzeugt sie beim Rendern mit dem Media-Manager-Typ und bettet sie ein (zwischengespeichert im AddOn-Cache).
+Formate, die dompdf nicht kann (z. B. AVIF), werden als PNG erzeugt; ohne passenden Typ wird das Original genommen.
 
 ## SVG und Karten
 

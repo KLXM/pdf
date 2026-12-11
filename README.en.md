@@ -95,7 +95,9 @@ Images are always read from the disk, never over HTTP. Allowed are the public fo
 <img src="<?= Pdf::dataUri(Path::addonData('shop', 'stamp.png')) ?>" alt="">   <!-- file outside of public/ -->
 ```
 
-Media Manager images (`/media/type/file.jpg`) are created on request and are no file – use the original or a data URI.
+Media Manager images work too (`/media/type/file.jpg` or `index.php?rex_media_type=…&rex_media_file=…`): the addon
+generates them while rendering with the media type and embeds them (cached in the addon cache). Formats dompdf can't
+draw (e.g. AVIF) are generated as PNG; without a matching type the original is used.
 
 ## SVG and maps
 

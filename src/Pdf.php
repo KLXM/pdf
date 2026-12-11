@@ -310,7 +310,7 @@ final class Pdf
             }
         }
 
-        $dompdf->loadHtml(Svg::inline($this->html), 'UTF-8');
+        $dompdf->loadHtml(Svg::inline(MediaImages::inline($this->html)), 'UTF-8');
         foreach ($this->info as $key => $value) {
             $dompdf->addInfo($key, $value);
         }

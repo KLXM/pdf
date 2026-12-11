@@ -8,6 +8,7 @@ keine Backend-Seiten, keine gespeicherte Konfiguration.
 - `src/Pdf.php` – öffentliche API: `fromHtml`, `fromView`, Builder (`paper`, `option`, `title`, `pageNumbers` …),
   `output`/`save`/`send`, `registerFont`, `media`, `dataUri`, `svg`. Baut die dompdf-Optionen (`createOptions`).
 - `src/Svg.php` – inline `<svg>` → `<img>` mit Data-URI im abschneidenden `<span>` (intern, ohne REDAXO testbar).
+- `src/MediaImages.php` – Media-Manager-Bilder in `<img src>` beim Rendern erzeugen und als Data-URI einbetten (intern).
 - `src/Settings.php` – Standardwerte und Bereinigung (intern, rein); `src/AsPdfSettings.php` + `src/PdfSettings.php` –
   Einstellungen in Code; `src/PdfAddon.php` – AddOn-Klasse, sammelt die Einstellungen (ClassDiscovery).
 - `src/ExtensionPoint/PdfOptions.php` – Extension Point `PDF_OPTIONS` (Subject `Dompdf\Options`).

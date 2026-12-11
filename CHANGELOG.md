@@ -4,6 +4,8 @@
 
 Erste Version: PDF-Dokumente aus HTML mit dompdf 3 für REDAXO 6 – ohne Backend-Seiten, Konfiguration im Code.
 
+- Bilder des Media Managers (`/media/typ/datei.jpg`, `index.php?rex_media_type=…`) werden beim Rendern mit dem Typ
+  erzeugt und eingebettet (zwischengespeichert); Formate, die dompdf nicht kann (z. B. AVIF), als PNG.
 - `Pdf::fromHtml()` (String oder `Renderable` des View-Systems) und `Pdf::fromView()` (View-Datei mit Closure),
   dazu `paper()`, `title()`, `info()`, `pageNumbers()`, `option()`, `output()`, `save()` und `send()` (inline oder
   Download, Dateiname nach RFC 6266, nie zwischengespeichert, `noindex`).
