@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0-beta.1 – unveröffentlicht
+## 1.0.0-beta.1 – 2026-12-12
 
 Erste Version: PDF-Dokumente aus HTML mit dompdf 3 für REDAXO 6 – ohne Backend-Seiten, Konfiguration im Code.
 
